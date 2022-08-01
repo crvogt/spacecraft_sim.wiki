@@ -3,7 +3,7 @@ The purpose of this scenario is to simulate on-orbit interactions between satell
 
 ### Spacecraft
 #### Thrusters
-Check the [thrusters]() page
+Check the [thrusters](https://github.com/crvogt/spacecraft_sim/wiki/Thrusters) page
 #### IMU
 Check the [IMJ]() page
 ### Perception
