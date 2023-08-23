@@ -8,7 +8,7 @@ The current code has only been tested with Ubuntu 20.04, ROS Noetic, and Gazebo 
 [3U Cubesat Mating]()
 [FSS 2D Model Predictive Control]()
 [Polysat Sensor World]()
-[Polysat Automated Manipulation]
+[Polysat Automated Manipulation]()
 
 ### Docker
 Install Docker
