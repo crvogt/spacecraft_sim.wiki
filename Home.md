@@ -3,7 +3,7 @@ The purpose of this scenario is to simulate on-orbit interactions between satell
 
 ## Getting Started
 The current code has only been tested with Ubuntu 20.04, ROS Noetic, and Gazebo 11. 
-### Running an Example
+### Examples
 This [example](https://github.com/crvogt/spacecraft_sim/wiki/Simple-Single-Agent-Example) allows for the demonstration of the attitude control, visual plugins, and manual manipulator maneuvering.
 ### Docker
 ### Host
