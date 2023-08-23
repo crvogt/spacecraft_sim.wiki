@@ -15,21 +15,33 @@ The current code has only been tested with Ubuntu 20.04, ROS Noetic, and Gazebo 
 [Polysat Automated Manipulation]()
 
 ### Docker
-Install Docker
-Run Docker image
+[Install Docker]()
+
+[Run Docker image]()
+
 ### Host
-Install ROS
-Install Gazebo
+[Install ROS]()
+
+[Install Gazebo]()
+
 ## Assets
 ### Plugins
 Thruster
+
 Thrust Plume Visual
+
 IMU
+
 Camera
+
 LiDAR
+
 Torsion Spring
+
 LED Visual
+
 Reaction Wheel
+
 Ground Truth
 
 ### Models
@@ -38,6 +50,9 @@ Ground Truth
 #### World Assets
 
 ## Control
+
 MoveIt
+
 Apriltag
+
 Position Control
